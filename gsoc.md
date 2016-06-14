@@ -6,6 +6,13 @@ Enhance the unit framework to be more dynamic?
 
 Plan
 
+TASK 1
+=======
+1) get working formatters and tickers for pandas catagorical dataframe
+
+2) have it work with https://github.com/matplotlib/matplotlib/blob/master/lib/matplotlib/tests/test_ticker.py#L215
+
+3) pie in the sky: have it working with bar 
 
 1) getting a pandas convertor
 
