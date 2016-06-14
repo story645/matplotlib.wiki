@@ -48,3 +48,6 @@ ax.plot(['a','b','c'],[1,2,3])
 ax.plot(['a', 'b',c'],['good','bad','indifferent'])
 ax.bar(['a','b',c'], [)
 ax.plot(catagorical_series, [1,2,3])
+
+
+build: export MPLLOCALFREETYPE=1 (& update docs)
