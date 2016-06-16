@@ -8,7 +8,7 @@ Plan
 
 TASK 1
 =======
-1) get working formatters and tickers for pandas catagorical dataframe
+1) get working formatters and tickers for pandas categorical dataframe
 
 2) have it work with https://github.com/matplotlib/matplotlib/blob/master/lib/matplotlib/tests/test_ticker.py#L215
 
