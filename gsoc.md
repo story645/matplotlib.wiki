@@ -20,7 +20,6 @@ Task 2 : Pandas
 
 Test
 =====
-2) 
 * ax.plot(['a','b','c'],[1,2,3])
 * ax.plot(['a', 'b',c'],['good','bad','indifferent'])
 * ax.bar(['a','b',c'], [)
