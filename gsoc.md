@@ -39,6 +39,7 @@ write ticker, formatter, locator
 conversion: artist.py, axis.py
 shouldn't touch the code that calls convertors, just get convertor working
 
-Wishlist Todo
+misc notes: 
 ==============
 build: export MPLLOCALFREETYPE=1 (& update docs)
+pythonw -m "nose" test_categorical.py
