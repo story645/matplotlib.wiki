@@ -4,16 +4,36 @@ GSOC NOTES:
 Use the unit framework to convert the data into categorical numbers
 Enhance the unit framework to be more dynamic
 
-ToDo
+Categorical ToDo
+================
+Close out PR:
+ 0) remove old str tests: tests_units_string_tests (don't need anymore)
+ 1) change name to StrCategoryConvertor, category.py
+ 2) explicitly register all string types on 2 and 3 and throw from future import up top
+ 2) remove .use('agg') from tests
+ 3) make empty list in axis init
+ 4) uses axis_init dict to convert single value
+ 5) update axis_unit & rerender - can't change original order
+ 6) make image test
+```python
+ax.plot(['a','b'])
+ax.plot(['a', 'b', 'c'])
+ax.plot(['b', 'c', 'd'])
+```
+0) categogorical colors
+1) sorted categories
+2) heirarichal categores
+2) Mouseover report label (bonus) by snapping to nearest one
+3) Clean up docs and write examples following [code guide](http://matplotlib.org/devel/coding_guide.html), can use blog posts as basis, 
+
+Other 
 ===============
+* scatter plot legend needs background
+* Py3.5 dict - matplotlib.cbook - index_of 
+  * write  asSequence wrapper over np.asarray in cbook, factor out np.asarray and replace with asSequence
+* Enum (convertor)
+* Support for pd.series category (look at support for regular series type) - this is a PR to Pandas
 
-2) Support for pd.series category (look at support for regular series type)
-
-3) Clean up docs and write examples following [code guide](http://matplotlib.org/devel/coding_guide.html)
-
-Test
-=====
-* ax.plot(catagorical_series, [1,2,3])
 
 misc notes: 
 ==============
