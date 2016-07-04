@@ -10,15 +10,15 @@ Close out PR:
 
  0) ~~remove old str tests: tests_units_string_tests (don't need anymore)~~
 
- 1) change name to StrCategoryConvertor, category.py
+ 1) ~~change name to StrCategoryConvertor, category.py~~
 
- 2) explicitly register all string types on 2 and 3 and throw from future import up top
+ 2) ~~explicitly register all string types on 2 and 3 and throw from future import up top~~
 
  2) ~~remove .use('agg') from tests~~
 
- 3) make empty list in axis init
+ 3) ~~make empty list in axis init~~
 
- 4) uses axis_init dict to convert single value
+ 4) ~~uses axis_init dict to convert single value~~
 
  5) update axis_unit & rerender - can't change original order
 
