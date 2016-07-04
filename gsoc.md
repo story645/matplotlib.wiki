@@ -21,7 +21,6 @@ Close out PR:
  4) ~~uses axis_init dict to convert single value~~
 
  5) update axis_unit & rerender - can't change original order
-
  6) make image test
 
 ```python
