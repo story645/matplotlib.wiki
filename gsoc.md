@@ -8,7 +8,7 @@ Categorical ToDo
 ================
 Close out PR:
 
- 0) remove old str tests: tests_units_string_tests (don't need anymore)
+ 0) ~~remove old str tests: tests_units_string_tests (don't need anymore)~~
 
  1) change name to StrCategoryConvertor, category.py
 
