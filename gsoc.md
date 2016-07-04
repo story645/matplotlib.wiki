@@ -7,8 +7,6 @@ Enhance the unit framework to be more dynamic
 ToDo
 ===============
 
-1) Clean up import so registered automatically and in matplotlib namespace
-
 2) Support for pd.series category (look at support for regular series type)
 
 3) Clean up docs and write examples following [code guide](http://matplotlib.org/devel/coding_guide.html)
