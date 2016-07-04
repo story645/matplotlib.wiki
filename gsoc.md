@@ -14,7 +14,7 @@ Close out PR:
 
  2) explicitly register all string types on 2 and 3 and throw from future import up top
 
- 2) remove .use('agg') from tests
+ 2) ~~remove .use('agg') from tests~~
 
  3) make empty list in axis init
 
