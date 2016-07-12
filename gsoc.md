@@ -21,13 +21,19 @@ Close out PR:
  4) ~~uses axis_init dict to convert single value~~
 
  5) update axis_unit & rerender - can't change original order
- 6) make image test
+ * convert unit_data to an object
+ * formatters need references (not copies) to seqs and locs
 
 ```python
 ax.plot(['a','b'])
 ax.plot(['a', 'b', 'c'])
 ax.plot(['b', 'c', 'd'])
 ```
+ 
+6) make image tests
+
+Other
+======
 
 0) categorical colors
 
@@ -42,15 +48,17 @@ ax.plot(['b', 'c', 'd'])
 Other 
 ===============
 
-* scatter plot legend needs background
+* scatter plot legend needs background - open issue
 
 * Py3.5 dict - matplotlib.cbook - index_of 
 
   * write  asSequence wrapper over np.asarray in cbook, factor out np.asarray and replace with asSequence
+  * hhttps://github.com/matplotlib/matplotlib/pull/6712
 
 * Enum (convertor)
 
 * Support for pd.series category (look at support for regular series type) - this is a PR to Pandas
+* kwargs as cycler: https://github.com/pydata/pandas/pull/12547
 
 
 misc notes: 
