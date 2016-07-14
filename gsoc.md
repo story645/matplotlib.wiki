@@ -36,8 +36,9 @@ Other
 ======
 
 0) categorical colors: 
-    cmap/norm that does 1-1 mapping (like when plotting satellite missing value codes...)
-
+ 
+ * cmap/norm that does 1-1 mapping (like when plotting satellite missing value codes...)
+ * categorical colormap that goes {category=color....} (dictColormap...)
 1) sorted categories
 
 2) hierarchical categories
