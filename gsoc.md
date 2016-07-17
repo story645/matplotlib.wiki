@@ -50,7 +50,7 @@ Other
 Other 
 ===============
 
-* scatter plot legend needs background - open issue
+* ~~scatter plot legend needs background - open issue~~
 
 * Py3.5 dict - matplotlib.cbook - index_of 
 
