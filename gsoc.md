@@ -37,7 +37,11 @@ Other
 
 3) Clean up docs and write examples following [code guide](http://matplotlib.org/devel/coding_guide.html), can use blog posts as basis, 
 
-5) scales: data mapped to visual properties: x, y (color, shape)
+5) scales: data mapped to visual properties: x, y (color, shape) (altair introduces this)
+ 
+ * scales: map data to visual properties
+ * guides: axes and legends 
+ * marks: visual elements
 
 
 Other 
