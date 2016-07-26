@@ -8,7 +8,7 @@ Categorical ToDo
 ================
 Close out PR:
 
- 5) update axis_unit & rerender - can't change original order
+1. update axis_unit & rerender - can't change original order
  * convert unit_data to an object
  * formatters need references (not copies) to seqs and locs
 
@@ -18,26 +18,26 @@ ax.plot(['a', 'b', 'c'])
 ax.plot(['b', 'c', 'd'])
 ```
  
-6) make image tests
+2. make image tests
 
 Other
 ======
 
-0) categorical colors: 
+1. categorical colors: 
  
  * cmap/norm that does 1-1 mapping (like when plotting satellite missing value codes...)
  * categorical colormap that goes {category=color....} (dictColormap...)
  * set axis properties to get good label mapping
 
-1) sorted categories
+2. sorted categories
 
-2) hierarchical categories
+3. hierarchical categories
 
-2) mouseover report label by snapping to nearest one
+4. mouseover report label by snapping to nearest one
 
-3) Clean up docs and write examples following [code guide](http://matplotlib.org/devel/coding_guide.html), can use blog posts as basis, 
+5. Clean up docs and write examples following [code guide](http://matplotlib.org/devel/coding_guide.html), can use blog posts as basis, 
 
-5) scales: data mapped to visual properties: x, y (color, shape) (altair introduces this)
+6. scales: data mapped to visual properties: x, y (color, shape) (altair introduces this)
  
  * scales: map data to visual properties
  * guides: axes and legends 
