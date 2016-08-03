@@ -29,15 +29,17 @@ Other
  * categorical colormap that goes {category=color....} (dictColormap...)
  * set axis properties to get good label mapping
 
-2. sorted categories
+2. categorical heat maps
 
-3. hierarchical categories
+3. sorted categories
 
-4. mouseover report label by snapping to nearest one
+4. hierarchical categories
 
-5. Clean up docs and write examples following [code guide](http://matplotlib.org/devel/coding_guide.html), can use blog posts as basis, 
+5. mouseover report label by snapping to nearest one
 
-6. scales: data mapped to visual properties: x, y (color, shape) (altair introduces this)
+6. Clean up docs and write examples following [code guide](http://matplotlib.org/devel/coding_guide.html), can use blog posts as basis, 
+
+7. scales: data mapped to visual properties: x, y (color, shape) (altair introduces this)
  
  * scales: map data to visual properties
  * guides: axes and legends 
