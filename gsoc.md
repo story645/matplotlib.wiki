@@ -46,18 +46,20 @@ Other
 
 Other 
 ===============
-
 * matplotlib simple plots tutorials: line, scatter, bar, pie, heatmap
-* Py3.5 dict support in [numpy](https://mail.scipy.org/pipermail/numpy-discussion/2016-July/075843.html)
-* Enum (convertor)
-* Support for pd.series category (look at support for regular series type) - this is a PR to Pandas
+* Enum (convertor? or in sanitize_sequence)
 * kwargs as cycler: https://github.com/pydata/pandas/pull/12547
 * labels only exist after rendering (fig.canvas.draw(), plt.draw(), plt.show())
 
+Other libraries
+================
+* Py3.5 dict support in [numpy](https://mail.scipy.org/pipermail/numpy-discussion/2016-July/075843.html)
+* Support for pd.series category (look at support for regular series type) - this is a PR to Pandas
+* xarray fancy indexing 
+
+
 misc notes: 
 ==============
-
 build: export MPLLOCALFREETYPE=1 (& update docs)
-
 Python Framework Bug: pythonw -m "nose" test_categorical.py
 
